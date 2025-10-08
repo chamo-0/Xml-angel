@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Musicos>
+    <Musico>
+        <nombre Discografia="the wonder years" Origen="USA">The Wonder Years</nombre>
+        <anio_formacion>2005</anio_formacion>
+        <genero>Punk-Pop</genero>
+        <forntman>buenas profe</forntman>
+        <discos>
+            <disco>el pelon</disco>
+            <disco>bajo la lluvia</disco>
+        </discos>
+    </Musico>
+    <Musico>
+        <nombre Discografia="malditos records" Origen="ESP">La Polla Records</nombre>
+        <anio_formacion>1980</anio_formacion>
+        <genero>Punk</genero>
+        <forntman>lo logre</forntman>
+        <discos>
+            <disco>el pelon</disco>
+            <disco>bajo la lluvia</disco>
+        </discos>
+    </Musico>
+    <Musico>
+        <nombre Discografia="tiny matador" Origen="USA">Phoebe Bridgers</nombre>
+        <anio_formacion>2012</anio_formacion>
+        <genero>Indie-folk</genero>
+        <forntman>mas rapido de lo que pense</forntman>
+        <discos>
+            <disco>el pelon</disco>
+            <disco>bajo la lluvia</disco>
+        </discos>
+    </Musico>
+</Musicos>
